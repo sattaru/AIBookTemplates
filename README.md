@@ -10,6 +10,8 @@ AI-powered book templates and resources for authors.
 
 ## The FDE Cookbook by Praveen Sattaru
 
+[Download the AI governance checklist](FDE-Governance-Checklist.pdf) to record customer approvals, test results and open issues before a trial or rollout. The two-page worksheet is designed for printing.
+
 **[Open the engineering labs](FDEExamples/README.md)** for 163 scenarios across 50 recipes, system maps, editable data, a cost calculator, optional local AI commentary and automated tests. Try `python FDEExamples/lab.py run 25 --case 2` from the repository root.
 
 The original 50 short Python labs use sample data to test decisions from the book. Each runs offline with Python 3 and its standard library. No accounts, API keys or package installation are needed.
